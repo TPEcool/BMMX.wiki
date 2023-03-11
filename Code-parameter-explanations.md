@@ -1,4 +1,4 @@
-Formatted as parameter type - detailed description.
+Formatted as **parameter** _type_ - detailed description.
 
 * **TrackIDPrefix** *string* - the prefix of all track IDs. It works like this: prefix_SongID
 * **Tracks** *{string}* - song IDs.
