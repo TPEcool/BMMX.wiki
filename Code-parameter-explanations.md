@@ -2,7 +2,7 @@ Formatted as **parameter** _type_ - detailed description.
 
 * **TrackIDPrefix** *string* - the prefix of all track IDs. It works like this: prefix_SongID
 * **Tracks** *{string}* - song IDs.
-* **TrackLen** *{string}* - song lengths. If the amount of minutes is a single digit (including 0), formatted as m:ss. Otherwise should be formatted as mm:ss.
+* **TrackLen** *{string}* - song lengths. If the amount of minutes is a single digit (including 0), formatted as **m:ss**. Otherwise should be formatted as **mm:ss**.
 * **TrackImgSmall** *{string}* - all filenames of the small square images. Including extension, excluding path.
 * **TrackImgLarge** *{string}* - all filenames of the large 4:3 images. Same rules as the small images.
 * **TrackDescs** _{string}_ - all track descriptions.
