@@ -1,5 +1,6 @@
 Formatted as **parameter** _type_ - detailed description.
 
+# Track data
 * **TrackIDPrefix** *string* - the prefix of all track IDs. It works like this: prefix_SongID
 * **Tracks** *{string}* - song IDs.
 * **TrackLen** *{string}* - song lengths. If the amount of minutes is a single digit (including 0), formatted as **m:ss**. Otherwise should be formatted as **mm:ss**.
@@ -11,6 +12,7 @@ Formatted as **parameter** _type_ - detailed description.
 * **TrackAuthors** _{string}_ - track authors. For middle names/nicknames, use the ‘ symbol instead of “ which causes errors. Adding a comma will, in BEE2, change “Author:” to “Authors:”.
 * **TrackFiles** _{string}_ - full track filenames, not including the path but including the extension.
 * **TrackSamples** _{string}_ - 10s sample filenames. The same rules apply here.
+# Suggestions, package info and groups
 * **TrackStyleSuggestion** _string_-  the suggested style. Refer to the Styles section of this document to find out about the valid styles.
 * **suggestionsEnabled** _boolean_ - Self-explanatory. Set to true to enable styled suggestions. You can alternatively set TrackStyleSuggestion to nil to disable suggestions..
 * **Group** _string_ - the group of your music.
