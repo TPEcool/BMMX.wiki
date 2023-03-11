@@ -1,3 +1,4 @@
+# Package creation
 If the text instructions logged after the end of package generation are unclear, here is a step-by-step guide:
 1. Copy the entirety of the script’s log from the beginning up until “//Compile sequence ended” and paste it into a text file called “info.txt”.
 ![step1_A](https://user-images.githubusercontent.com/75689188/224504414-eb97bcbb-dd7f-41fa-a2d0-2820c7130dd2.png)
@@ -10,6 +11,7 @@ If the text instructions logged after the end of package generation are unclear,
 7.1. In **music_custom**, put all the images. .PNG is advised.
 7.2. In **custom**, put all the ten second-long audio samples. You can use .OGG or .WAV.
 If your samples are >10 seconds, you can use Audacity or Cloudconvert.
+# Sound conversion
 ## Instructions for Cloudconvert
 1. Go to cloudconvert.com and upload your files.
 
