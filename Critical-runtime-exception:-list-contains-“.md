@@ -1,0 +1,1 @@
+If you get this error, this means one of the lists contains the " symbol (or \" in code). This error was manually created by me because BEE2 throws an error if you have this symbol in a package in a way different from "Tag" "Value". Instead of this symbol use the ' symbol
