@@ -22,3 +22,25 @@ If your samples are >10 seconds, you can use Audacity or Cloudconvert.
 3. Set Trim Start to 00:00:00 and Trim End to 00:00:10.
 
 ![step3_C](https://user-images.githubusercontent.com/75689188/224504848-09c11c1d-7c1e-469d-9a9e-45bd5b9eff1e.png)
+
+4. Click Okay.
+5. Click on Convert and wait until it is done. Then download the files.
+
+![step3_D](https://user-images.githubusercontent.com/75689188/224504904-1313403e-0586-4dec-be4b-83bb3b68e5f0.png)
+## Instructions for Audacity
+1. Open your audio in Audacity.
+2. At the bottom of the window, set the dropdown to “Start and end of selection”.
+3. In the right field, set 00:00:00:00.10:
+
+![Aud_step1](https://user-images.githubusercontent.com/75689188/224504992-562daf8d-a9c6-4dc2-b48e-0e58482e8b7a.png)
+(please excuse me for Russian image)
+
+4. Now press Ctrl+T or click this button:
+
+![Aud_step2](https://user-images.githubusercontent.com/75689188/224505086-378f9a39-9a0f-4cc2-ad25-a662b9a2dd3e.png)
+
+5. Go to File>Export>Export as .wav.
+6. Export it however and wherever you like.
+7.3. In music, put all the full audio files.
+7.3.1. If your music is NOT .wav, 44100 hertz, stereo, signed 16-bit PCM, use Cloudconvert.com to change this data.
+8. Place this package in your BEE2 packages/ folder.
